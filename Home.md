@@ -1,1 +1,2 @@
-Welcome to the Metallic-Desktop wiki!
+### Welcome to the Metallic-Desktop wiki!
+
