@@ -7,4 +7,7 @@ Created my journal
 ### 1/20/2021 (1 hour)
 First team meeting; went over startup project goals
 
-# Total: 2.5 hours
+### 1/22/2021 (1 hour)
+Meeting with professor about project ideas
+
+# Total: 3.5 hours
